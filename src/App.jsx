@@ -18,7 +18,7 @@ Font.register({
 
 const titles = ["শিরোনাম", "বর্ণনা", "তথ্যসূত্র"];
 const data = [
-  { name: "কোম্পানির নাম", meaning: "FabTech.IT", reference: "প্রযুক্তি ও সফটওয়্যার সলিউশন কোম্পানি" },
+  { name: "কোম্পানির ", meaning: "FabTech.IT", reference: "প্রযুক্তি ও সফটওয়্যার সলিউশন কোম্পানি" },
   { name: "সেবা", meaning: "মোবাইল অ্যাপ, ওয়েবসাইট ডেভেলপমেন্ট, সফটওয়্যার সলিউশন", reference: "Flutter, Java, Laravel, React, PHP" },
   { name: "মিশন", meaning: "সবার জন্য মানসম্মত ও নিরাপদ সফটওয়্যার সমাধান প্রদান", reference: "গ্রাহক সন্তুষ্টি আমাদের লক্ষ্য" },
   { name: "অবস্থান", meaning: "ঢাকা, বাংলাদেশ", reference: "অনলাইন ও অফলাইন সার্ভিস" },
